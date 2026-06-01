@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FutureMe — Talk To The Person You're Becoming</title>
+    <!-- Google Fonts Inter & Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Particle System Canvas -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- Global Background Ambient Glows -->
+    <div class="ambient-glow" id="glow-1"></div>
+    <div class="ambient-glow-2" id="glow-2"></div>
+
+    <!-- ==========================================================================
+       VIEW 1: LANDING PAGE
+       ========================================================================== -->
+    <div id="view-landing" class="app-view active-view">
+        <nav class="navbar" id="main-navbar">
+            <div class="container nav-container">
+                <a href="#" class="logo">FutureMe</a>
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="#" class="nav-link">Home</a></li>
+                    <li><a href="#features" class="nav-link">Features</a></li>
+                    <li><a href="#demo" class="nav-link">Demo</a></li>
+                    <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <button class="btn btn-secondary nav-enter-btn" id="enter-app-nav-btn">Log In</button>
+                    <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </nav>
+
+        <section class="hero">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <h1>Talk To The Person You're Becoming</h1>
+                    <p>FutureMe uses Google Gemini AI to create a hyper-personalized future version of you that can guide, motivate, and reflect on your life journey.</p>
+                    <div class="hero-actions">
+                        <button class="btn btn-primary start-journey-trigger">Start Your Journey</button>
+                        <a href="#demo" class="btn btn-secondary">Watch Demo</a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="orb-wrapper">
+                        <div class="glowing-orb"></div>
+                        <div class="chat-preview-window glass-panel" id="demo">
+                            <div class="chat-header">
+                                <div class="avatar"></div>
+                                <div class="chat-user-info">
+                                    <h4>Future You</h4>
+                                    <span>Identity Confirmed • Age 45</span>
+                                </div>
+                            </div>
+                            <div class="chat-body" id="chat-stream-container">
+                                <!-- Typewriter Mock Chat Sequence -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="features" id="features">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2>Engineered For Self Evolution</h2>
+                    <p>Synthesizing spatial projection, neuro-narratives, and core predictive analytics to bridge the loop between who you are and who you want to be.</p>
+                </div>
+                <div class="features-grid">
+                    <div class="feature-card glass-panel reveal">
+                        <div class="feature-icon">👤</div>
+                        <h3>AI Future Self</h3>
+                        <p>Instantly generate an adaptive neural projection representing your character years down your structural timeline.</p>
+                    </div>
+                    <div class="feature-card glass-panel reveal">
+                        <div class="feature-icon">👁️</div>
+                        <h3>Guided Reflection</h3>
+                        <p>Receive deeply personalized psychological prompts crafted to unlock hidden blocks and optimize cognitive vectors.</p>
+                    </div>
+                    <div class="feature-card glass-panel reveal">
+                        <div class="feature-icon">📦</div>
+                        <h3>Memory Vault</h3>
+                        <p>Securely encrypt core lifecycle memories, ensuring safe processing layers that train your future projection model.</p>
+                    </div>
+                    <div class="feature-card glass-panel reveal">
+                        <div class="feature-icon">🎯</div>
+                        <h3>Goal Tracking</h3>
+                        <p>Map high-order aspirations into daily operational checkpoints with interactive automated feedback telemetry.</p>
+                    </div>
+                    <div class="feature-card glass-panel reveal">
+                        <div class="feature-icon">⏳</div>
+                        <h3>Personal Timeline</h3>
+                        <p>Visualize chronological growth velocity via multi-axis state mapping systems designed for modern high achievers.</p>
+                    </div>
+                    <div class="feature-card glass-panel reveal">
+                        <div class="feature-icon">🔥</div>
+                        <h3>AI Motivation</h3>
+                        <p>Receive dynamic real-time contextual feedback and strategic encouragement calibrated directly to your emotional patterns.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="how-it-works">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2>The Framework Of Time Calibration</h2>
+                    <p>Three architectural stages separating current reality from deliberate structural alignment.</p>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-panel">
+                            <span class="step-number">Step 01</span>
+                            <h3>Reflect on who you are today</h3>
+                            <p>Complete a modern multidimensional evaluation tracking your current value frameworks, psychological state, and underlying anxieties.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-panel">
+                            <span class="step-number">Step 02</span>
+                            <h3>Generate your future self</h3>
+                            <p>Our proprietary deep language processing models aggregate your trajectory vectors to map out a precise, responsive version of you.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-panel">
+                            <span class="step-number">Step 03</span>
+                            <h3>Start meaningful conversations</h3>
+                            <p>Unlock a high-fidelity interactive chat portal to gather objective operational mentoring and validation from your future identity.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="age-selector-section">
+            <div class="container">
+                <div class="interactive-panel glass-panel reveal">
+                    <h3>Meet yourself in... <span id="age-display-value">10 Years</span></h3>
+                    <div class="slider-container">
+                        <input type="range" min="0" max="3" value="2" class="range-slider" id="age-range-slider">
+                        <div class="slider-labels" id="slider-labels">
+                            <span data-index="0">1 Year</span>
+                            <span data-index="1">5 Years</span>
+                            <span data-index="2" class="active">10 Years</span>
+                            <span data-index="3">20 Years</span>
+                        </div>
+                    </div>
+                    <div class="dynamic-output-box">
+                        <p id="dynamic-insight-text">"In 10 years, you've built the life you're dreaming about today. Every obstacle you face right now became structural foundation."</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="testimonials" id="testimonials">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2>Validated Through Time</h2>
+                    <p>How stepping out of temporal echo chambers has unlocked fundamental perspective breakthroughs.</p>
+                </div>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card glass-panel reveal">
+                        <p class="testimonial-quote">This completely changed how I process long-term anxiety. It systematically reframes macro challenges into simple daily design variables.</p>
+                        <div class="user-profile">
+                            <div class="profile-pic">AM</div>
+                            <div class="profile-info">
+                                <h5>Anya Mehta</h5>
+                                <span>Founder, Vector Health</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card glass-panel reveal">
+                        <p class="testimonial-quote">It felt precisely like having a hyper-empathetic executive coach who has access to the full dataset of my internal emotional history.</p>
+                        <div class="user-profile">
+                            <div class="profile-pic">DK</div>
+                            <div class="profile-info">
+                                <h5>Devon King</h5>
+                                <span>Principal Engineer</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card glass-panel reveal">
+                        <p class="testimonial-quote">I have never experienced anything this radically personal. It cuts right through surface level optimism directly to core truth.</p>
+                        <div class="user-profile">
+                            <div class="profile-pic">SR</div>
+                            <div class="profile-info">
+                                <h5>Sarah Ross</h5>
+                                <span>Visual Artist</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="cta-section" id="cta">
+            <div class="container">
+                <div class="cta-wrapper glass-panel reveal">
+                    <div class="cta-bg-glow"></div>
+                    <h2>Your Future Self Is Waiting.</h2>
+                    <p>The gap between who you are and who you want to become is bridged by a single tactical conversation. Begin tracking tomorrow, today.</p>
+                    <button class="btn btn-primary start-journey-trigger">Start Your First Conversation</button>
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <div class="container footer-grid">
+                <div class="footer-info">
+                    <div class="footer-brand">FutureMe</div>
+                    <div class="footer-copyright">© FutureMe. All rights reserved.</div>
+                </div>
+                <ul class="footer-links">
+                    <li><a href="#" class="footer-link">Privacy</a></li>
+                    <li><a href="#" class="footer-link">Terms</a></li>
+                    <li><a href="#" class="footer-link">Founder Ecosystem</a></li>
+                </ul>
+            </div>
+        </footer>
+    </div>
+
+
+    <!-- ==========================================================================
+       VIEW 2: ONBOARDING EVALUATION MATRIX
+       ========================================================================== -->
+    <div id="view-onboarding" class="app-view">
+        <header class="app-header">
+            <div class="container header-container">
+                <div class="logo logo-onboard">FutureMe</div>
+                <button class="btn btn-secondary exit-onboard-btn">Back to Home</button>
+            </div>
+        </header>
+
+        <div class="container flex-center onboarding-wrapper">
+            <div class="onboarding-card glass-panel" id="onboarding-wizard">
+                <div class="progress-bar-container">
+                    <div class="progress-bar-fill" id="onboarding-progress" style="width: 25%;"></div>
+                </div>
+                
+                <div class="step-indicator">STAGE <span id="onboard-step-number">01</span> / 04</div>
+
+                <form id="onboarding-form" onsubmit="event.preventDefault();">
+                    
+                    <!-- Onboarding Step 1: Temporal Focus -->
+                    <div class="onboard-step active-step" data-step="1">
+                        <h2>Calibrate Your Identity Coordinates</h2>
+                        <p class="step-desc">Establish the temporal coordinates to bridge who you are today with who you are projecting.</p>
+                        
+                        <div class="form-group">
+                            <label for="user-name">What should your Future Self call you?</label>
+                            <input type="text" id="user-name" required placeholder="Enter your full name or preferred name">
+                        </div>
+
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="user-age">Your Current Age</label>
+                                <input type="number" id="user-age" min="12" max="100" required placeholder="e.g. 25">
+                            </div>
+                            <div class="form-group">
+                                <label for="target-age">Projected Target Age</label>
+                                <select id="target-age" required>
+                                    <option value="30">Age 30 (Immediate Horizon)</option>
+                                    <option value="35">Age 35 (Foundation Years)</option>
+                                    <option value="40">Age 40 (Peak Impact)</option>
+                                    <option value="45" selected>Age 45 (Mid-Life Wisdom)</option>
+                                    <option value="50">Age 50 (Strategic Mastery)</option>
+                                    <option value="60">Age 60 (Legacy Transition)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="user-profession">What is your current field of focus / profession?</label>
+                            <input type="text" id="user-profession" required placeholder="e.g. Software Engineer, Visual Artist, Med Student">
+                        </div>
+                    </div>
+
+                    <!-- Onboarding Step 2: Value Frameworks -->
+                    <div class="onboard-step" data-step="2">
+                        <h2>Synthesize Value Frameworks</h2>
+                        <p class="step-desc">Select up to 4 core anchors driving your psychological matrix. Your Future Self will reflect these values.</p>
+                        
+                        <div class="values-chips-container" id="values-chips">
+                            <div class="value-chip" data-value="Growth & Mastery">Growth & Mastery</div>
+                            <div class="value-chip" data-value="Creativity & Art">Creativity & Art</div>
+                            <div class="value-chip" data-value="Wealth & Influence">Wealth & Influence</div>
+                            <div class="value-chip" data-value="Mindfulness & Peace">Mindfulness & Peace</div>
+                            <div class="value-chip" data-value="Adventure & Risk">Adventure & Risk</div>
+                            <div class="value-chip" data-value="Family & Community">Family & Community</div>
+                            <div class="value-chip" data-value="Autonomy & Freedom">Autonomy & Freedom</div>
+                            <div class="value-chip" data-value="Security & Stability">Security & Stability</div>
+                            <div class="value-chip" data-value="Altruism & Service">Altruism & Service</div>
+                            <div class="value-chip" data-value="Intellectual rigor">Intellectual Rigor</div>
+                        </div>
+
+                        <div class="form-group" style="margin-top: 1.5rem;">
+                            <label for="custom-values">Or add a custom core value anchor (optional):</label>
+                            <input type="text" id="custom-values" placeholder="e.g. Radical Honesty, Stoicism">
+                        </div>
+                    </div>
+
+                    <!-- Onboarding Step 3: Deep Vectors & Blocks -->
+                    <div class="onboard-step" data-step="3">
+                        <h2>Map Structural Blocks & Desires</h2>
+                        <p class="step-desc">Honesty is paramount here. The AI uses these vectors to form structural feedback.</p>
+                        
+                        <div class="form-group">
+                            <label for="user-anxieties">What are your primary current anxieties or recurring fears?</label>
+                            <textarea id="user-anxieties" required rows="3" placeholder="e.g. 'I am terrified I will waste my twenties hopping between mediocre jobs and end up unfulfilled...'"></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="user-aspirations">What do you hope to have completely resolved or achieved by your target age?</label>
+                            <textarea id="user-aspirations" required rows="3" placeholder="e.g. 'I want to have built an independent business, achieved financial sovereignty, and feel comfortable in my own skin...'"></textarea>
+                        </div>
+                    </div>
+
+                    <!-- Onboarding Step 4: The Unfiltered Journal -->
+                    <div class="onboard-step" data-step="4">
+                        <h2>A Day in the Life (Cognitive Snap)</h2>
+                        <p class="step-desc">Write a short, raw, uncensored log entry of how a typical day feels for you right now. Write like nobody is reading.</p>
+                        
+                        <div class="form-group">
+                            <label for="user-journal">Daily Journal Capture</label>
+                            <textarea id="user-journal" required rows="5" placeholder="e.g. 'Woke up at 7:30. Stared at my phone for 20 mins. Felt rushed to log in for work. Programmed some basic React code, then drank coffee. I feel like I'm scrolling too much and wasting my evenings...'"></textarea>
+                        </div>
+
+                        <!-- Neural Link Generation Loading Simulation -->
+                        <div class="neural-loading-overlay" id="neural-calibration-log">
+                            <div class="spinner"></div>
+                            <h3 class="calib-title">CALIBRATING NEURAL ALIGNMENT</h3>
+                            <div class="log-stream" id="calibration-log-stream">
+                                <div>[LOG] Initiating cognitive mapping matrix...</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Button Wizard Controls -->
+                    <div class="onboarding-controls">
+                        <button type="button" class="btn btn-secondary" id="onboard-prev-btn" style="visibility: hidden;">Previous</button>
+                        <button type="button" class="btn btn-primary" id="onboard-next-btn">Next Step</button>
+                    </div>
+
+                </form>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- ==========================================================================
+       VIEW 3: SECURE TEMPORAL DASHBOARD (WORKSPACE)
+       ========================================================================== -->
+    <div id="view-dashboard" class="app-view">
+        <div class="dashboard-layout">
+            
+            <!-- Dashboard Sidebar -->
+            <aside class="dash-sidebar glass-panel">
+                <div class="dash-brand">
+                    <span class="logo-emoji">⚡</span>
+                    <span class="brand-text">FutureMe</span>
+                </div>
+                
+                <div class="temporal-status-card">
+                    <div class="pulse-indicator"></div>
+                    <div class="status-details">
+                        <div class="status-label">TEMPORAL CONNECTION</div>
+                        <div class="status-value">Active • Age <span id="dash-future-age-display">45</span></div>
+                    </div>
+                </div>
+
+                <nav class="dash-nav">
+                    <button class="dash-nav-btn active-tab" data-tab="chat-hub">
+                        <span class="nav-icon">💬</span>
+                        <span class="nav-text">Dialogue Hub</span>
+                    </button>
+                    <button class="dash-nav-btn" data-tab="memory-vault">
+                        <span class="nav-icon">🔒</span>
+                        <span class="nav-text">Memory Vault</span>
+                    </button>
+                    <button class="dash-nav-btn" data-tab="goal-telemetry">
+                        <span class="nav-icon">📈</span>
+                        <span class="nav-text">Goal Telemetry</span>
+                    </button>
+                </nav>
+
+                <div class="sidebar-footer">
+                    <div class="user-meta-summary">
+                        <div class="user-meta-name" id="dash-user-name">Traveler</div>
+                        <div class="user-meta-role" id="dash-user-profession">Software Engineer</div>
+                    </div>
+                    <div style="display: flex; flex-direction: column; gap: 0.5rem; width: 100%;">
+                        <button class="btn btn-secondary reset-timeline-btn" id="reset-profile-trigger">Reset Link</button>
+                        <button class="btn btn-secondary sign-out-btn" id="sign-out-trigger" style="background: rgba(239, 68, 68, 0.08); border-color: rgba(239, 68, 68, 0.15); color: #f87171;">Sign Out</button>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- Dashboard Main Panel Space -->
+            <main class="dash-main-space">
+                
+                <!-- SUB-VIEW 1: DIALOGUE HUB -->
+                <section class="dash-subview active-subview" id="subview-chat-hub">
+                    <div class="workspace-card glass-panel chat-workspace">
+                        <div class="workspace-header">
+                            <div class="header-avatar-info">
+                                <div class="avatar dash-avatar"></div>
+                                <div class="identity-badge">
+                                    <h3>Future You (<span id="chat-header-age">Age 45</span>)</h3>
+                                    <span class="sub-status" id="connection-status-msg">TEMPORAL TELEMETRY SECURED • SYNCED VIA GEMINI</span>
+                                </div>
+                            </div>
+                            <button class="btn btn-secondary btn-small" id="clear-chat-btn">Clear Timeline logs</button>
+                        </div>
+
+                        <div class="chat-messages-container" id="dash-chat-messages">
+                            <!-- Live Chat Dialogue Stream -->
+                            <div class="message future-you system-calibration-msg">
+                                <p>[TEMPORAL SYNCHRONIZATION ESTABLISHED]</p>
+                                <p class="timestamp">Just now</p>
+                            </div>
+                        </div>
+
+                        <div class="chat-input-row">
+                            <textarea id="chat-input-box" rows="1" placeholder="Ask your future self about a choice, express an anxiety, or discuss a goal..."></textarea>
+                            <button class="btn btn-primary" id="send-chat-btn">
+                                <span class="send-text">Transmit</span>
+                                <span class="send-icon">➔</span>
+                            </button>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- SUB-VIEW 2: MEMORY VAULT -->
+                <section class="dash-subview" id="subview-memory-vault">
+                    <div class="workspace-card glass-panel vault-workspace">
+                        <div class="workspace-header">
+                            <div>
+                                <h2>Chronological Memory Vault</h2>
+                                <p>Securely log critical experiences, hard choices, and life philosophies. Your Future Self remembers these events and will refer to them.</p>
+                            </div>
+                        </div>
+
+                        <div class="vault-grid">
+                            
+                            <!-- Add Memory Form -->
+                            <div class="memory-form-card glass-panel">
+                                <h3>Secure a New Memory</h3>
+                                <form id="add-memory-form" onsubmit="event.preventDefault();">
+                                    <div class="form-group">
+                                        <label for="mem-title">Incident Title / Core Anchor</label>
+                                        <input type="text" id="mem-title" required placeholder="e.g. Quit corporate job to go solo">
+                                    </div>
+                                    
+                                    <div class="form-grid">
+                                        <div class="form-group">
+                                            <label for="mem-category">Category</label>
+                                            <select id="mem-category">
+                                                <option value="Career">Career & Status</option>
+                                                <option value="Relationships">Relationships</option>
+                                                <option value="Personal Philosophy">Personal Philosophy</option>
+                                                <option value="Crisis & Survival">Crisis & Survival</option>
+                                                <option value="Trivial Habit">Trivial Habit</option>
+                                            </select>
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="mem-importance">Emotional Anchor Weight</label>
+                                            <select id="mem-importance">
+                                                <option value="High">High Priority</option>
+                                                <option value="Medium" selected>Medium Priority</option>
+                                                <option value="Low">Low Priority</option>
+                                            </select>
+                                        </div>
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label for="mem-content">What exactly happened, and what did you learn?</label>
+                                        <textarea id="mem-content" required rows="4" placeholder="Write the raw details. Mention specific emotions or key breakthroughs..."></textarea>
+                                    </div>
+
+                                    <button type="submit" class="btn btn-primary btn-full" id="save-memory-btn">Encrypt & Store Memory</button>
+                                </form>
+                            </div>
+
+                            <!-- Memories Display list -->
+                            <div class="memories-feed">
+                                <h3>Encrypted Core Timeline Anchors</h3>
+                                <div class="memories-list" id="memories-list-feed">
+                                    <!-- Dynamic list of logged memories -->
+                                    <div class="empty-state">
+                                        <div class="empty-icon">🔓</div>
+                                        <p>No lifecycle memories logged yet. Add your first memory above to feed your Future Self's cognitive engine.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </section>
+
+                <!-- SUB-VIEW 3: GOAL TELEMETRY -->
+                <section class="dash-subview" id="subview-goal-telemetry">
+                    <div class="workspace-card glass-panel telemetry-workspace">
+                        <div class="workspace-header">
+                            <div>
+                                <h2>Goal Calibration Telemetry</h2>
+                                <p>Map your high-order milestones into temporal buckets. Mark achievements to trigger growth velocity reports.</p>
+                            </div>
+                        </div>
+
+                        <div class="telemetry-grid">
+                            
+                            <!-- Goal Creation Form -->
+                            <div class="goal-form-card glass-panel">
+                                <h3>Add Tactical Growth Milestone</h3>
+                                <form id="add-goal-form" onsubmit="event.preventDefault();">
+                                    <div class="form-group">
+                                        <label for="goal-title">Operational Milestone</label>
+                                        <input type="text" id="goal-title" required placeholder="e.g. Save $50,000 liquid capital">
+                                    </div>
+
+                                    <div class="form-grid">
+                                        <div class="form-group">
+                                            <label for="goal-target-time">Timeline Slot</label>
+                                            <select id="goal-target-time">
+                                                <option value="1 Year">1 Year Horizon</option>
+                                                <option value="5 Years">5 Years Horizon</option>
+                                                <option value="10 Years">10 Years Horizon</option>
+                                                <option value="20 Years">20 Years Horizon</option>
+                                            </select>
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="goal-category">Feature Category</label>
+                                            <select id="goal-category">
+                                                <option value="Career">Career Development</option>
+                                                <option value="Financial">Financial Sovereignty</option>
+                                                <option value="Physical">Physical Optimization</option>
+                                                <option value="Spiritual">Spiritual / Peace</option>
+                                                <option value="Relationships">Social Network / Family</option>
+                                            </select>
+                                        </div>
+                                    </div>
+
+                                    <button type="submit" class="btn btn-primary btn-full" id="save-goal-btn">Calibrate Milestone</button>
+                                </form>
+
+                                <!-- Growth Meter -->
+                                <div class="growth-meter-panel">
+                                    <h4>Temporal Velocity Telemetry</h4>
+                                    <div class="progress-radial-container">
+                                        <div class="telemetry-percentage-text" id="telemetry-percentage">0%</div>
+                                        <div class="telemetry-sub-label">Milestones Achieved</div>
+                                    </div>
+                                    <p class="velocity-critique" id="telemetry-critique">"No operational milestones established. Temporal calibration is currently running at base index."</p>
+                                </div>
+                            </div>
+
+                            <!-- Interactive Goals Checklist grouped by Chronological Buckets -->
+                            <div class="goals-timeline-container">
+                                <h3>Chronological Growth Slots</h3>
+                                <div class="goals-timeline" id="goals-timeline-feed">
+                                    <!-- Dynamic checklist sorted by years -->
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </section>
+
+            </main>
+        </div>
+    </div>
+
+    <!-- Reconnect Modal Overlay -->
+    <div class="reconnect-modal-overlay" id="reconnect-modal">
+        <div class="reconnect-modal-card glass-panel">
+            <h3>Temporal Link Sync</h3>
+            <p>We found an existing active temporal alignment for <span id="reconnect-user-name" style="color: var(--accent); font-weight: 700;">Traveler</span>. How would you like to proceed?</p>
+            <div class="reconnect-actions">
+                <button class="btn btn-primary" id="reconnect-accept-btn">Reconnect Link</button>
+                <button class="btn btn-secondary" id="reconnect-reset-btn" style="color: #f87171; background: rgba(239, 68, 68, 0.05); border-color: rgba(239, 68, 68, 0.1);">Calibrate New Timeline</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Frontend Core Application Engine JS -->
+    <script src="js/app.js"></script>
+</body>
+</html>
